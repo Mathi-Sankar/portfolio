@@ -14,7 +14,7 @@ export const profile = {
 export const stats = [
   { num: "3", lbl: "Internships" },
   { num: "10 mo", lbl: "Industry experience" },
-  { num: "2", lbl: "Flagship projects" },
+  { num: "4", lbl: "Flagship projects" },
   { num: "8.05", lbl: "CGPA / 10" },
 ];
 
@@ -60,6 +60,32 @@ export const experience = [
 
 export const projects = [
   {
+    name: "PIPELINEX",
+    subtitle: "Azure Big Data Warehouse",
+    description:
+      "Enterprise-grade big data pipeline and warehouse built natively on Microsoft Azure, turning messy e-commerce data into business-ready insights.",
+    points: [
+      "Medallion Architecture (Bronze → Silver → Gold) on Azure Databricks + Delta Lake, with PySpark orchestrating all transformation logic.",
+      "Seamlessly joins structured relational data from Delta Lake with unstructured NoSQL data from MongoDB Atlas — across 100,000+ records.",
+      "Gold layer enables complex analyst queries in under 5 seconds, surfaced through interactive Power BI dashboards.",
+    ],
+    tags: ["Azure", "PySpark", "Databricks", "Delta Lake", "MongoDB", "Power BI"],
+    link: "https://github.com/Mathi-Sankar/pipelinex-azure-bigdata",
+  },
+  {
+    name: "INTERVIEWEDGE",
+    subtitle: "AI SaaS Interview Platform",
+    description:
+      "Production-ready full-stack SaaS platform that simulates technical and behavioral interviews with live AI coaching and automated feedback.",
+    points: [
+      "HD low-latency live video calling via WebRTC with slot-based scheduling, persistent chat, and role-specific interview flows.",
+      "Google Gemini AI dynamically generates tailored interview questions in real-time by analyzing live session context.",
+      "Next.js 15 frontend backed by PostgreSQL on Supabase with Prisma ORM; produces a detailed AI feedback report automatically after every session.",
+    ],
+    tags: ["Next.js 15", "WebRTC", "Gemini AI", "PostgreSQL", "Supabase", "Prisma"],
+    link: "https://github.com/Mathi-Sankar/interview-ai",
+  },
+  {
     name: "STOCKSAGE",
     subtitle: "ML-powered trading platform",
     description:
@@ -96,7 +122,7 @@ export const skills = [
     category: "Frameworks & Libraries",
     items: [
       "React.js",
-      "Next.js",
+      "Next.js 15",
       "Node.js",
       "FastAPI",
       "Django",
@@ -106,6 +132,9 @@ export const skills = [
       "JavaFX",
       "Streamlit",
       "OpenCV",
+      "PySpark",
+      "Prisma",
+      "WebRTC",
     ],
   },
   {
@@ -114,11 +143,15 @@ export const skills = [
       "AWS Lambda",
       "AWS Bedrock",
       "Azure",
+      "Azure Databricks",
       "Docker",
       "MongoDB",
       "DynamoDB",
       "MySQL",
       "SQL Server",
+      "PostgreSQL",
+      "Supabase",
+      "Power BI",
     ],
   },
   {
